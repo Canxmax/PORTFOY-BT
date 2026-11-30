@@ -1,0 +1,2 @@
+DATABASE = "portfoy.db"
+TOKEN = ""
